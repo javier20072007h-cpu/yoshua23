@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autos de Carrera - Velocidad y Adrenalina</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --color-principal: #d10000;
+    --color-secundario: #ffe8e8;
+    --color-acento: #ffcc00;
+    --color-texto: #1b1b1b;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-texto);
+}
+body {
+    line-height: 1.6;
+    background-color: var(--color-secundario);
+}
+h1 {
+    font-size: 2.5em;
+    color: white;
+    padding: 10px 0;
+}
+h2 {
+    color: var(--color-acento);
+    border-bottom: 2px solid var(--color-principal);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+h3 {
+    color: var(--color-principal);
+    font-size: 1.4em;
+    margin-top: 15px;
+}
+.nav-bar {
+    background-color: var(--color-texto);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.nav-list a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    padding: 5px 10px;
+    transition: color 0.3s, background-color 0.3s;
+}
+.nav-list a:hover {
+    color: var(--color-principal);
+    background-color: white;
+    border-radius: 5px;
+}
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.parrafo-principal {
+    font-size: 1.1em;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+.parrafo-destacado {
+    font-style: italic;
+    color: var(--color-acento);
+    font-size: 1.2em;
+    background-color: var(--color-secundario);
+    padding: 10px;
+    border-left: 5px solid var(--color-acento);
+    margin: 20px 0;
+}
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    height: 400px;
+    margin-bottom: 30px;
+}
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    height: 100%;
+}
+.carousel-slide {
+    min-width: 100%;
+    height: 100%;
+}
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 1.5em;
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.info-card {
+    flex: 1 1 300px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    border: 2px solid var(--color-principal);
+    text-align: center;
+}
+footer {
+    background-color: var(--color-texto);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+<body>
+<header style="background-color: var(--color-principal); text-align: center;">
+    <h1>AUTOS DE CARRERA 🏎️</h1>
+    <h3>Velocidad, potencia y adrenalina al máximo</h3>
+</header>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autos de Carrera</title>
+    <style>
+        body {
+            background-color: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #e10600;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+
+        .descripcion {
+            margin: 20px auto;
+            max-width: 800px;
+            font-size: 1.2em;
+            color: #ccc;
+        }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px;
+        }
+
+        .galeria img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border: 3px solid #e10600;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            background-color: #222;
+            padding: 15px;
+            font-size: 1em;
+        }
+
+        a {
+            color: #00bfff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🏎️ Autos de Carrera</h1>
+    </header>
+
+    <section class="descripcion">
+        <p>Bienvenido a nuestra página dedicada a los autos de carrera más rápidos del mundo. 
+        Aquí encontrarás una galería con algunos de los modelos más impresionantes del automovilismo.</p>
+    </section>
+
+    <section class="galeria">
+        <img src="C:\Users\laura\Downloads\download.jpg">
+        <img src="C:\Users\laura\Downloads\download (1).jpg">
+        <img src="C:\Users\laura\Downloads\max-verstappen-red-bull-racing.jpg" alt="Red Bull Racing">
+        <img src="C:\Users\laura\Downloads\OIP (2).jpg" alt="McLaren F1">
+    </section>
+
+    <footer>
+        <p>Más información en: 
+            <a href="https://www.formula1.com/" target="_blank">Sitio oficial de la Fórmula 1</a>
+        </p>
+        <p>© 2025 Autos de Carrera</p>
+    </footer>
+
+</body>
+</html>
